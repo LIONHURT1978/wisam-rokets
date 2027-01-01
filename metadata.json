@@ -1,0 +1,6 @@
+{
+  "name": "WISAM Missile & Rocket Technology",
+  "description": "Global bilingual scientific encyclopedia documenting the history, engineering, categories, countries, manufacturers, and scientists of rocket and space technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
